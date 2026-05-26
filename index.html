@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Azumi ATM</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="logo">
+            Azumi
+        </div>
+
+        <div class="screen">
+
+            
+
+            <div id="welcome">
+
+                <h2>Bienvenido 👋</h2>
+
+                <p>
+                    Ingresa tu nombre para comenzar
+                </p>
+
+                <input type="text" id="nameInput" placeholder="Tu nombre">
+
+                <button onclick="startApp()">
+                    Continuar
+                </button>
+
+            </div>
+
+            
+
+            <div id="app" class="hidden">
+
+                <div class="chat" id="chat"></div>
+
+                <div class="options">
+
+                    <button onclick="depositCoins()">
+                        🪙 Depositar monedas
+                    </button>
+
+                    <button onclick="showInvestments()">
+                        📈 Ver inversiones
+                    </button>
+
+                    <button onclick="showHealth()">
+                        💚 Salud financiera
+                    </button>
+
+                </div>
+
+                <div class="status">
+                    Saldo actual:
+                    <span class="green">$14.25</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/logic.js"></script>
+
+</body>
+</html>
