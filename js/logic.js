@@ -115,3 +115,25 @@ function showHealth(){
     }, 800);
 
 }
+
+const feedbackBtn = document.getElementById("feedbackBtn");
+const feedbackModal = document.getElementById("feedbackModal");
+const closeModal = document.getElementById("closeModal");
+const openForm = document.getElementById("openForm");
+
+feedbackBtn.addEventListener("click", () => {
+    feedbackModal.classList.remove("hidden");
+});
+
+closeModal.addEventListener("click", () => {
+    feedbackModal.classList.add("hidden");
+});
+
+openForm.addEventListener("click", () => {
+
+    window.open(
+        "https://docs.google.com/forms/d/e/1FAIpQLSd4nBdhWcQmbvt3duC_RGcBcSmO6H7Or10TXYHxTEIFnAVYJw/viewform?usp=publish-editor",
+        "_blank"
+    );
+
+});

@@ -111,3 +111,90 @@ button{
     color:#72ff98;
     font-weight:bold;
 }
+
+
+
+#feedbackBtn{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+
+    width:65px;
+    height:65px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#2f6cff;
+    color:white;
+
+    font-size:28px;
+    cursor:pointer;
+
+    box-shadow:0 0 20px #2f6cff;
+
+    z-index:1000;
+}
+
+
+
+#feedbackModal{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.7);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:1001;
+}
+
+.modal-content{
+    width:90%;
+    max-width:400px;
+
+    background:#08142f;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    border:2px solid #2f6cff;
+
+    color:white;
+
+    text-align:center;
+}
+
+.modal-content h2{
+    margin-bottom:10px;
+}
+
+.modal-content p{
+    margin-bottom:20px;
+}
+
+#openForm{
+    background:#2f6cff;
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+}
+
+#closeModal{
+    float:right;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.hidden{
+    display:none !important;
+}
